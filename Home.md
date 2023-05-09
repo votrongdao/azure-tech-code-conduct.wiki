@@ -1,5 +1,5 @@
 Welcome to the azure-tech-code-conduct wiki!
-### All group members should follow### 
+### All group members should follow
 ## Throughout each interaction:
 
 # Be friendly and welcoming
