@@ -1,5 +1,6 @@
 Welcome to the azure-tech-code-conduct wiki!
-# All group members should follow
+# Azure Vietnam User Group – Code of Conduct 
+## All group members should follow 
 ## Throughout each interaction:
 
 ### Be friendly and welcoming
